@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: myFont;
+  src: url(./assets/edundot.ttf);
+}
+
+@font-face {
+  font-family: myFont2;
+  src: url(./assets/editundo.ttf);
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+.move-x {
+  animation: moveAnimation linear;
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes moveAnimation {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.moveLink {
+  opacity: 0;
+  transition: all ease 0.3s;
+}
+
+.link:hover .moveLink {
+  opacity: 1; 
+}
+
+.link h1 {
+  transition: all ease-out 0.1s;
+}
+
+.link:hover h1 {
+  opacity: 0;
+}
+
