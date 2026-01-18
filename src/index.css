@@ -2,12 +2,12 @@
 
 @font-face {
   font-family: myFont;
-  src: url(./assets/edundot.ttf);
+  src: url(/edundot.ttf);
 }
 
 @font-face {
   font-family: myFont2;
-  src: url(./assets/editundo.ttf);
+  src: url(/editundo.ttf);
 }
 
 html.lenis,

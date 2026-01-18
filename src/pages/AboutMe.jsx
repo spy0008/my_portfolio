@@ -119,7 +119,7 @@ const AboutMe = () => {
         >
           <img
             className="h-full object-cover w-full"
-            src="./src/assets/images/image3.webp"
+            src="./images/image3.webp"
             alt=""
           />
         </div>

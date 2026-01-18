@@ -8,7 +8,7 @@ const Video = () => {
         autoPlay
         loop
         muted
-        src="./src/assets/myHero.mp4"
+        src="/myHero.mp4"
       ></video>
     </div>
   );

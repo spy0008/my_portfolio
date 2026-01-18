@@ -14,11 +14,11 @@ const Navbar = () => {
         <div className="lg:w-36 w-18">
           {path.pathname === "/projects" || path.pathname === "/about"  ? (
             <Link to="/">
-              <img className="w-full" src="./src/assets/images/textBlack.svg" alt="image" />
+              <img className="w-full" src="/images/textBlack.svg" alt="image" />
             </Link>
           ) : (
             <Link to="/">
-              <img className="w-full" src="./src/assets/text.svg" alt="image" />
+              <img className="w-full" src="/text.svg" alt="image" />
             </Link>
           )}
         </div>

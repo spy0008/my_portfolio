@@ -92,7 +92,7 @@ const FullScreenNav = () => {
         <div className="navLink flex p-2 w-full justify-between items-start">
           <div className="p-3">
             <div className="lg:w-36 w-18">
-              <img className="w-full" src="./src/assets/text.svg" alt="" />
+              <img className="w-full" src="./text.svg" alt="" />
             </div>
           </div>
           <div
@@ -124,7 +124,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw]  shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project1.jpg"
+                    src="./images/project1.png"
                     alt="image"
                   />
                   <h2 className="font-[myFont] mx-2 whitespace-nowrap text-center leading-none font-semibold text-5xl lg:text-[8.5vw] uppercase">
@@ -132,7 +132,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw]  shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project4.jpg"
+                    src="./images/project4.png"
                     alt="image"
                   />
                 </div>
@@ -142,7 +142,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw] shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project2.jpg"
+                    src="./images/project2.png"
                     alt="image"
                   />
                   <h2 className="font-[myFont]  whitespace-nowrap text-center leading-none font-semibold text-5xl lg:text-[8.5vw] uppercase">
@@ -150,7 +150,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw]  shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project3.jpg"
+                    src="./images/project3.png"
                     alt="image"
                   />
                 </div>
@@ -175,7 +175,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw]  shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project2.jpg"
+                    src="./images/project2.png"
                     alt="image"
                   />
                   <h2 className="font-[myFont] mx-2 whitespace-nowrap text-center leading-none font-semibold text-5xl lg:text-[8.5vw] uppercase">
@@ -183,7 +183,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw]  shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project5.jpg"
+                    src="./images/project5.png"
                     alt="image"
                   />
                 </div>
@@ -193,7 +193,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw] shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project3.jpg"
+                    src="./images/project3.png"
                     alt="image"
                   />
                   <h2 className="font-[myFont]  whitespace-nowrap text-center leading-none font-semibold text-5xl lg:text-[8.5vw] uppercase">
@@ -201,7 +201,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw]  shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project8.jpg"
+                    src="./images/project8.png"
                     alt="image"
                   />
                 </div>
@@ -226,7 +226,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw]  shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project7.png"
+                    src="./images/project7.png"
                     alt="image"
                   />
                   <h2 className="font-[myFont] mx-2 whitespace-nowrap text-center leading-none font-semibold text-[8.5vw] uppercase">
@@ -234,7 +234,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw]  shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project1.jpg"
+                    src="./images/project1.png"
                     alt="image"
                   />
                 </div>
@@ -244,7 +244,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw] shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project3.jpg"
+                    src="./images/project3.png"
                     alt="image"
                   />
                   <h2 className="font-[myFont]  whitespace-nowrap text-center leading-none font-semibold text-[8.5vw] uppercase">
@@ -252,7 +252,7 @@ const FullScreenNav = () => {
                   </h2>
                   <img
                     className="h-[9vw] lg:h-[6vw]  shrink-0 rounded-full object-cover w-[17vw]"
-                    src="./src/assets/images/project4.jpg"
+                    src="./images/project4.png"
                     alt="image"
                   />
                 </div>
